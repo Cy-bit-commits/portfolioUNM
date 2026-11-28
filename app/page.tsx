@@ -20,8 +20,9 @@ export default function HomePage() {
         <nav className="mx-auto flex min-h-[68px] w-[min(100%-48px,1000px)] items-center justify-between gap-6 max-[560px]:w-[calc(100%-36px)] max-[560px]:flex-wrap max-[560px]:gap-2 max-[560px]:py-2" aria-label="Main navigation">
           <a className="font-[var(--font-mono)] text-[13px] font-semibold tracking-[-0.04em] text-[#3149a5] max-[560px]:text-[11px]" href="#home">cyrusdale.dev</a>
           <div className="flex items-center gap-7 text-xs text-[#71756e] max-[560px]:gap-[13px] max-[560px]:text-[10px]">
-            <a className="transition-colors hover:text-[#e46b4f]" href="#about">About</a>
-            <a className="transition-colors hover:text-[#e46b4f]" href="#journal">Photos</a>
+            <a className="transition-colors hover:text-[#e46b4f]" href="#home">Home</a>
+            <a className="transition-colors hover:text-[#e46b4f]" href="#about">About Me</a>
+            <a className="transition-colors hover:text-[#e46b4f]" href="#skills">Skills</a>
             <a className="transition-colors hover:text-[#e46b4f]" href="#projects">Projects</a>
             <a className="rounded-full border border-[#d9d2c4] px-[13px] py-2 text-[#252541] transition-colors hover:border-[#3149a5] hover:bg-[#edf0ff] hover:text-[#3149a5] max-[560px]:px-[9px] max-[560px]:py-1.5" href="#contact">Contact</a>
           </div>
