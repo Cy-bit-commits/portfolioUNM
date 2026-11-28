@@ -20,8 +20,8 @@ export default function HomePage() {
         <nav className="mx-auto flex min-h-[68px] w-[min(100%-48px,1000px)] items-center justify-between gap-6 max-[560px]:w-[calc(100%-36px)] max-[560px]:flex-wrap max-[560px]:gap-2 max-[560px]:py-2" aria-label="Main navigation">
           <a className="font-[var(--font-mono)] text-[13px] font-semibold tracking-[-0.04em] text-[#3149a5] max-[560px]:text-[11px]" href="#home">cyrusdale.dev</a>
           <div className="flex items-center gap-7 text-xs text-[#71756e] max-[560px]:gap-[13px] max-[560px]:text-[10px]">
-            <a className="transition-colors hover:text-[#e46b4f]" href="#about">About</a>
-            <a className="transition-colors hover:text-[#e46b4f]" href="#skills">Skills</a>
+            <a className="transition-colors hover:text-[#e46b4f]" href="#about">My story</a>
+            <a className="transition-colors hover:text-[#e46b4f]" href="#journal">Life notes</a>
             <a className="transition-colors hover:text-[#e46b4f]" href="#projects">Projects</a>
             <a className="rounded-full border border-[#d9d2c4] px-[13px] py-2 text-[#252541] transition-colors hover:border-[#3149a5] hover:bg-[#edf0ff] hover:text-[#3149a5] max-[560px]:px-[9px] max-[560px]:py-1.5" href="#contact">Contact</a>
           </div>
@@ -43,10 +43,10 @@ export default function HomePage() {
             </svg>
             <h1 className="mt-3 text-[clamp(43px,6.5vw,68px)] leading-[1.03] font-semibold tracking-[-0.075em] max-[560px]:text-[clamp(43px,12vw,60px)]" id="hero-title">Cyrus Dale<br />C. Bahinting<span className="text-[#e46b4f]">.</span></h1>
             <p className="mt-5 max-w-[400px] text-[15px] leading-[1.8] text-[#71756e] max-[560px]:text-[13px]">
-              Web development student at the University of Northwestern Mindanao.
+              A student, aspiring web developer, and work in progress. This is a little home for the things I build and the moments that matter to me.
             </p>
             <div className="mt-[27px] flex flex-wrap items-center gap-5">
-              <a className="inline-flex min-h-[42px] items-center justify-center rounded-[7px] bg-[#3149a5] px-[15px] text-xs font-semibold text-white transition-colors hover:bg-[#25377f] motion-reduce:transition-none" href="#projects">See my projects</a>
+              <a className="inline-flex min-h-[42px] items-center justify-center rounded-[7px] bg-[#3149a5] px-[15px] text-xs font-semibold text-white transition-colors hover:bg-[#25377f] motion-reduce:transition-none" href="#journal">Read my life notes</a>
               <a className="text-xs font-medium text-[#50564f] transition-colors hover:text-[#e46b4f] motion-reduce:transition-none" href="https://github.com/Cy-bit-commits" target="_blank" rel="noreferrer">GitHub</a>
               <a className="text-xs font-medium text-[#50564f] transition-colors hover:text-[#e46b4f] motion-reduce:transition-none" href="https://www.linkedin.com/in/cyrus-bahinting-bb230b352/" target="_blank" rel="noreferrer">LinkedIn</a>
             </div>
@@ -65,12 +65,63 @@ export default function HomePage() {
 
         <section className="grid grid-cols-[0.8fr_1.2fr] gap-[50px] border-t border-[#e7e6df] py-12 max-[560px]:grid-cols-1 max-[560px]:gap-4 max-[560px]:py-9" id="about">
           <div>
-            <h2 className="text-[23px] font-semibold tracking-[-0.055em] max-[560px]:text-[21px]">About</h2>
+            <p className="font-[var(--font-mono)] text-[9px] tracking-[0.08em] text-[#788078] uppercase">The short version</p>
+            <h2 className="mt-2 text-[23px] font-semibold tracking-[-0.055em] max-[560px]:text-[21px]">My story</h2>
           </div>
           <div className="max-w-[570px]">
             <p className="mt-[3px] text-sm leading-[1.85] text-[#71756e]">
-              I learn by building small web projects and exploring new ideas.
+              I’m studying at the University of Northwestern Mindanao and learning web development one idea at a time. This site brings together my projects, what I’m learning, and a few personal moments along the way.
             </p>
+          </div>
+        </section>
+
+        <section className="border-t border-[#e7e6df] py-12 max-[560px]:py-9" id="journal">
+          <div className="flex items-end justify-between gap-6 max-[560px]:items-start max-[560px]:flex-col max-[560px]:gap-2">
+            <div>
+              <p className="font-[var(--font-mono)] text-[9px] tracking-[0.08em] text-[#788078] uppercase">A few things that make me, me</p>
+              <h2 className="mt-2 text-[23px] font-semibold tracking-[-0.055em] max-[560px]:text-[21px]">Life notes</h2>
+            </div>
+            <p className="max-w-[360px] text-xs leading-[1.75] text-[#71756e]">
+              Not a perfect timeline—just small snapshots of where I am and what I care about.
+            </p>
+          </div>
+
+          <div className="mt-6 grid grid-cols-3 gap-4 max-[760px]:grid-cols-2 max-[560px]:grid-cols-1 max-[560px]:gap-3">
+            <article className="rounded-[9px] border border-[#e7e2d9] bg-white p-5">
+              <p className="font-[var(--font-mono)] text-[9px] tracking-[0.08em] text-[#3149a5] uppercase">Learning</p>
+              <h3 className="mt-3 text-base font-semibold tracking-[-0.035em]">One idea at a time</h3>
+              <p className="mt-2 text-xs leading-[1.8] text-[#71756e]">
+                I’m growing as a web developer by studying, trying things out, and making projects of my own.
+              </p>
+            </article>
+
+            <article className="rounded-[9px] border border-[#e7e2d9] bg-white p-5">
+              <p className="font-[var(--font-mono)] text-[9px] tracking-[0.08em] text-[#984d3a] uppercase">Making</p>
+              <h3 className="mt-3 text-base font-semibold tracking-[-0.035em]">Learning by building</h3>
+              <p className="mt-2 text-xs leading-[1.8] text-[#71756e]">
+                From little browser experiments to larger app ideas, each project gives me something new to learn.
+              </p>
+            </article>
+
+            <article className="overflow-hidden rounded-[9px] border border-[#e7e2d9] bg-white">
+              <div className="aspect-[1.65] overflow-hidden bg-[#eeeee9]">
+                <Image
+                  src="/family.jpeg"
+                  alt="Cyrus spending time outdoors with family"
+                  width={2000}
+                  height={1333}
+                  className="h-full w-full object-cover"
+                  sizes="(max-width: 560px) 100vw, (max-width: 760px) 50vw, 33vw"
+                />
+              </div>
+              <div className="p-5">
+                <p className="font-[var(--font-mono)] text-[9px] tracking-[0.08em] text-[#756019] uppercase">Family</p>
+                <h3 className="mt-3 text-base font-semibold tracking-[-0.035em]">The people around me</h3>
+                <p className="mt-2 text-xs leading-[1.8] text-[#71756e]">
+                  A favorite family moment, and a reminder that life is bigger than what happens on a screen.
+                </p>
+              </div>
+            </article>
           </div>
         </section>
 

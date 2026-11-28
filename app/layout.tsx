@@ -13,9 +13,9 @@ const monoFont = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Cyrus Dale C. Bahinting — Portfolio",
+  title: "Cyrus Dale C. Bahinting — Life & Work",
   description:
-    "Portfolio of Cyrus Dale C. Bahinting, student and web developer at the University of Northwestern Mindanao.",
+    "A personal portfolio and life journal by Cyrus Dale C. Bahinting, student and aspiring web developer at the University of Northwestern Mindanao.",
 };
 
 export default function RootLayout({
