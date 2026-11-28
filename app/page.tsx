@@ -20,7 +20,7 @@ export default function HomePage() {
         <nav className="mx-auto flex min-h-[68px] w-[min(100%-48px,1000px)] items-center justify-between gap-6 max-[560px]:w-[calc(100%-36px)] max-[560px]:flex-wrap max-[560px]:gap-2 max-[560px]:py-2" aria-label="Main navigation">
           <a className="font-[var(--font-mono)] text-[13px] font-semibold tracking-[-0.04em] text-[#3149a5] max-[560px]:text-[11px]" href="#home">cyrusdale.dev</a>
           <div className="flex items-center gap-7 text-xs text-[#71756e] max-[560px]:gap-[13px] max-[560px]:text-[10px]">
-            <a className="transition-colors hover:text-[#e46b4f]" href="#about">My story</a>
+            <a className="transition-colors hover:text-[#e46b4f]" href="#about">About</a>
             <a className="transition-colors hover:text-[#e46b4f]" href="#journal">Photos</a>
             <a className="transition-colors hover:text-[#e46b4f]" href="#projects">Projects</a>
             <a className="rounded-full border border-[#d9d2c4] px-[13px] py-2 text-[#252541] transition-colors hover:border-[#3149a5] hover:bg-[#edf0ff] hover:text-[#3149a5] max-[560px]:px-[9px] max-[560px]:py-1.5" href="#contact">Contact</a>
@@ -31,7 +31,7 @@ export default function HomePage() {
       <main className="mx-auto w-[min(100%-48px,1000px)] max-[560px]:w-[calc(100%-36px)]">
         <section className="grid min-h-[410px] grid-cols-[minmax(0,1.2fr)_minmax(220px,0.8fr)] items-center gap-12 py-[75px] pb-[78px] max-[760px]:min-h-[360px] max-[760px]:grid-cols-[minmax(0,1fr)_minmax(190px,0.75fr)] max-[760px]:gap-7 max-[560px]:min-h-0 max-[560px]:grid-cols-1 max-[560px]:gap-[30px] max-[560px]:py-[58px] max-[560px]:pb-12" id="home" aria-labelledby="hero-title">
           <div className="max-w-[700px]">
-            <p className="m-0 flex items-center gap-[9px] font-[var(--font-mono)] text-[10px] tracking-[0.08em] text-[#788078] uppercase"><span className="size-[7px] rounded-full bg-[#e46b4f] shadow-[0_0_0_3px_#f9e5dd]" /> Student & developer</p>
+            <p className="m-0 flex items-center gap-[9px] font-[var(--font-mono)] text-[10px] tracking-[0.08em] text-[#788078] uppercase"><span className="size-[7px] rounded-full bg-[#e46b4f] shadow-[0_0_0_3px_#f9e5dd]" /> Student x developer</p>
             <svg className="mt-[21px] block h-[15px] w-[30px] rounded-[2px] shadow-[0_1px_3px_rgb(32_35_31_/_18%)]" viewBox="0 0 60 30" role="img" aria-label="Flag of the Philippines">
               <rect width="60" height="15" fill="#0038A8" />
               <rect y="15" width="60" height="15" fill="#CE1126" />
@@ -70,7 +70,7 @@ export default function HomePage() {
           </div>
           <div className="max-w-[570px]">
             <p className="mt-[3px] text-sm leading-[1.85] text-[#71756e]">
-              I’m studying at the University of Northwestern Mindanao and learning web development one idea at a time. This site brings together my projects, what I’m learning, and a few personal moments along the way.
+              I’m studying at the University of Northwestern Mindanao. Love life!
             </p>
           </div>
         </section>
@@ -83,7 +83,7 @@ export default function HomePage() {
                 <h3 className="mt-2 text-lg font-semibold tracking-[-0.045em]">Photo journal</h3>
               </div>
               <p className="max-w-[360px] text-xs leading-[1.75] text-[#71756e]">
-                A few favorite moments with family and friends.
+                :&gt;.
               </p>
             </div>
 
