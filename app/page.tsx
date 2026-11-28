@@ -53,7 +53,7 @@ export default function HomePage() {
           </div>
           <div className="w-full max-w-[300px] justify-self-end overflow-hidden rounded-2xl border border-[#d9def3] bg-[#edf0ff] shadow-[12px_12px_0_#f8d7c9] max-[760px]:max-w-[260px] max-[560px]:mt-1 max-[560px]:w-[78%] max-[560px]:max-w-[280px] max-[560px]:justify-self-center">
             <Image
-              src="/profile.jpg"
+              src="/profile.jpeg"
               alt="Cyrus with classmates"
               width={1280}
               height={720}
@@ -103,25 +103,137 @@ export default function HomePage() {
               </p>
             </article>
 
-            <article className="overflow-hidden rounded-[9px] border border-[#e7e2d9] bg-white">
-              <div className="aspect-[1.65] overflow-hidden bg-[#eeeee9]">
-                <Image
-                  src="/family.jpeg"
-                  alt="Cyrus spending time outdoors with family"
-                  width={2000}
-                  height={1333}
-                  className="h-full w-full object-cover"
-                  sizes="(max-width: 560px) 100vw, (max-width: 760px) 50vw, 33vw"
-                />
-              </div>
-              <div className="p-5">
-                <p className="font-[var(--font-mono)] text-[9px] tracking-[0.08em] text-[#756019] uppercase">Family</p>
-                <h3 className="mt-3 text-base font-semibold tracking-[-0.035em]">The people around me</h3>
-                <p className="mt-2 text-xs leading-[1.8] text-[#71756e]">
-                  A favorite family moment, and a reminder that life is bigger than what happens on a screen.
-                </p>
-              </div>
+            <article className="rounded-[9px] border border-[#e7e2d9] bg-white p-5">
+              <p className="font-[var(--font-mono)] text-[9px] tracking-[0.08em] text-[#756019] uppercase">Perspective</p>
+              <h3 className="mt-3 text-base font-semibold tracking-[-0.035em]">More than a screen</h3>
+              <p className="mt-2 text-xs leading-[1.8] text-[#71756e]">
+                The best parts of life are often the simple moments shared with the people around me.
+              </p>
             </article>
+          </div>
+
+          <div className="mt-10 border-t border-[#e7e6df] pt-8">
+            <div className="flex items-end justify-between gap-6 max-[560px]:items-start max-[560px]:flex-col max-[560px]:gap-2">
+              <div>
+                <p className="font-[var(--font-mono)] text-[9px] tracking-[0.08em] text-[#788078] uppercase">Snapshots along the way</p>
+                <h3 className="mt-2 text-lg font-semibold tracking-[-0.045em]">Photo journal</h3>
+              </div>
+              <p className="max-w-[360px] text-xs leading-[1.75] text-[#71756e]">
+                A few favorite moments with family and friends.
+              </p>
+            </div>
+
+            <div className="mt-5 grid grid-cols-3 gap-4 max-[760px]:grid-cols-2 max-[560px]:grid-cols-1 max-[560px]:gap-3">
+              <article className="overflow-hidden rounded-[9px] border border-[#e7e2d9] bg-white">
+                <div className="aspect-[1.65] overflow-hidden bg-[#eeeee9]">
+                  <Image
+                    src="/family.jpeg"
+                    alt="A family outing outdoors"
+                    width={2000}
+                    height={1333}
+                    className="h-full w-full object-cover"
+                    sizes="(max-width: 560px) 100vw, (max-width: 760px) 50vw, 33vw"
+                  />
+                </div>
+                <div className="p-4">
+                  <p className="font-[var(--font-mono)] text-[9px] tracking-[0.08em] text-[#756019] uppercase">Family</p>
+                  <h4 className="mt-2 text-sm font-semibold">Out and about together</h4>
+                </div>
+              </article>
+
+              <article className="overflow-hidden rounded-[9px] border border-[#e7e2d9] bg-white">
+                <div className="aspect-[1.65] overflow-hidden bg-[#eeeee9]">
+                  <Image
+                    src="/family2.jpg"
+                    alt="A family photo together"
+                    width={768}
+                    height={1024}
+                    className="h-full w-full object-cover"
+                    sizes="(max-width: 560px) 100vw, (max-width: 760px) 50vw, 33vw"
+                  />
+                </div>
+                <div className="p-4">
+                  <p className="font-[var(--font-mono)] text-[9px] tracking-[0.08em] text-[#756019] uppercase">Family</p>
+                  <h4 className="mt-2 text-sm font-semibold">A moment together</h4>
+                </div>
+              </article>
+
+              <article className="overflow-hidden rounded-[9px] border border-[#e7e2d9] bg-white">
+                <div className="aspect-[1.65] overflow-hidden bg-[#eeeee9]">
+                  <Image
+                    src="/friends.jpg"
+                    alt="Friends sharing a moment at school"
+                    width={1280}
+                    height={720}
+                    className="h-full w-full object-cover"
+                    sizes="(max-width: 560px) 100vw, (max-width: 760px) 50vw, 33vw"
+                  />
+                </div>
+                <div className="p-4">
+                  <p className="font-[var(--font-mono)] text-[9px] tracking-[0.08em] text-[#3149a5] uppercase">Friends</p>
+                  <h4 className="mt-2 text-sm font-semibold">Good company at school</h4>
+                </div>
+              </article>
+            </div>
+
+            <details className="group mt-6">
+              <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-4 rounded-lg border border-[#d9def3] bg-[#edf0ff] px-4 text-xs font-semibold text-[#3149a5] transition-colors hover:bg-[#e3e8ff] [&::-webkit-details-marker]:hidden">
+                <span>Curious about me? See a few more photos</span>
+                <span className="font-[var(--font-mono)] text-base transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+              </summary>
+              <div className="mt-4 grid grid-cols-3 gap-4 max-[760px]:grid-cols-2 max-[560px]:grid-cols-1 max-[560px]:gap-3">
+                <article className="overflow-hidden rounded-[9px] border border-[#e7e2d9] bg-white">
+                  <div className="aspect-[1.4] overflow-hidden bg-[#eeeee9]">
+                    <Image
+                      src="/house.jpeg"
+                      alt="A garden view from home"
+                      width={1197}
+                      height={900}
+                      className="h-full w-full object-cover"
+                      sizes="(max-width: 560px) 100vw, (max-width: 760px) 50vw, 33vw"
+                    />
+                  </div>
+                  <div className="p-4">
+                    <p className="font-[var(--font-mono)] text-[9px] tracking-[0.08em] text-[#527b59] uppercase">Home</p>
+                    <h4 className="mt-2 text-sm font-semibold">A green view at home</h4>
+                  </div>
+                </article>
+
+                <article className="overflow-hidden rounded-[9px] border border-[#e7e2d9] bg-white">
+                  <div className="aspect-[1.4] overflow-hidden bg-[#eeeee9]">
+                    <Image
+                      src="/me.jpg"
+                      alt="Cyrus spending time with a young child"
+                      width={960}
+                      height={960}
+                      className="h-full w-full object-cover"
+                      sizes="(max-width: 560px) 100vw, (max-width: 760px) 50vw, 33vw"
+                    />
+                  </div>
+                  <div className="p-4">
+                    <p className="font-[var(--font-mono)] text-[9px] tracking-[0.08em] text-[#756019] uppercase">A little moment</p>
+                    <h4 className="mt-2 text-sm font-semibold">Time together outdoors</h4>
+                  </div>
+                </article>
+
+                <article className="overflow-hidden rounded-[9px] border border-[#e7e2d9] bg-white">
+                  <div className="aspect-[1.4] overflow-hidden bg-[#eeeee9]">
+                    <Image
+                      src="/me2.jpeg"
+                      alt="Cyrus sitting beside a calm stretch of water"
+                      width={960}
+                      height={1280}
+                      className="h-full w-full object-cover"
+                      sizes="(max-width: 560px) 100vw, (max-width: 760px) 50vw, 33vw"
+                    />
+                  </div>
+                  <div className="p-4">
+                    <p className="font-[var(--font-mono)] text-[9px] tracking-[0.08em] text-[#3149a5] uppercase">Outdoors</p>
+                    <h4 className="mt-2 text-sm font-semibold">A quiet moment by the water</h4>
+                  </div>
+                </article>
+              </div>
+            </details>
           </div>
         </section>
 
